@@ -1,0 +1,51 @@
+# CodePulse Configuration
+
+# Scan settings
+scan:
+  # Directories to exclude
+  exclude:
+    - node_modules
+    - .git
+    - __pycache__
+    - venv
+    - .venv
+    - dist
+    - build
+    - target
+    - .idea
+    - .vscode
+
+  # File extensions to include
+  include_extensions:
+    - .py
+    - .js
+    - .ts
+    - .java
+    - .go
+    - .rs
+    - .rb
+    - .cpp
+    - .c
+    - .h
+
+# Output settings
+output:
+  # Default format: terminal, json, markdown
+  format: terminal
+  
+  # Export directory
+  export_dir: reports
+  
+  # Generate ASCII charts
+  show_charts: true
+  
+  # Number of top files to show
+  top_files_count: 10
+
+# Report settings
+report:
+  # Include timestamp
+  include_timestamp: true
+  
+  # Show file size details
+  show_file_sizes: true
